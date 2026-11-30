@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Tech stack">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", Helvetica, Arial, sans-serif; }
+      .num { fill: #3a3a3a; font-size: 14px; }
+      .label { fill: #ff5a1f; font-size: 15px; letter-spacing: 2.5px; }
+      .item { fill: #f2efe9; font-size: 27px; font-weight: 600; letter-spacing: -.4px; }
+      .sep { fill: #ff5a1f; font-weight: 400; }
+      @keyframes in { from { opacity: 0; transform: translateX(-12px); } to { opacity: 1; transform: none; } }
+      .r1 { animation: in .7s .05s cubic-bezier(.2,.7,.2,1) both; }
+      .r2 { animation: in .7s .2s cubic-bezier(.2,.7,.2,1) both; }
+      .r3 { animation: in .7s .35s cubic-bezier(.2,.7,.2,1) both; }
+    </style>
+    <clipPath id="card"><rect width="1200" height="300" rx="22"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="300" fill="#0a0a0a"/>
+    <g stroke="#1f1f1f">
+      <line x1="48" y1="110" x2="1152" y2="110"/>
+      <line x1="48" y1="190" x2="1152" y2="190"/>
+      <line x1="300" y1="30" x2="300" y2="270"/>
+    </g>
+
+    <g class="r1">
+      <text x="48" y="78" class="mono num">01</text>
+      <text x="82" y="78" class="mono label">BACKEND</text>
+      <text x="336" y="80" class="sans item">Spring Boot<tspan class="sep">  /  </tspan>Node.js<tspan class="sep">  /  </tspan>Express</text>
+    </g>
+
+    <g class="r2">
+      <text x="48" y="158" class="mono num">02</text>
+      <text x="82" y="158" class="mono label">FRONTEND</text>
+      <text x="336" y="160" class="sans item">Next.js<tspan class="sep">  /  </tspan>React</text>
+    </g>
+
+    <g class="r3">
+      <text x="48" y="238" class="mono num">03</text>
+      <text x="82" y="238" class="mono label">TOOLS &amp; INFRA</text>
+      <text x="336" y="240" class="sans item">Claude Code<tspan class="sep"> / </tspan>Docker<tspan class="sep"> / </tspan>MySQL<tspan class="sep"> / </tspan>Linux<tspan class="sep"> / </tspan>AWS<tspan class="sep"> / </tspan>Redis<tspan class="sep"> / </tspan>Nginx</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="299" rx="22" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
+</svg>

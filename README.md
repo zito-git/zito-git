@@ -1,30 +1,17 @@
-## **👋 Hello**
+<p align="center">
+  <img src="img/header.svg" width="100%" alt="200 OK" />
+</p>
 
-![easyme](img/man.gif)
+<br />
 
-<!-- ## **📚 STACKS**
+<p align="center">
+  <img src="img/stack.svg" width="100%" alt="Backend: Spring Boot, Node.js, Express / Frontend: Next.js, React / Tools & Infra: Claude Code, Docker, MySQL, Linux, AWS, Redis, Nginx" />
+</p>
 
-<div style="display:flex">
-<img src="https://img.shields.io/badge/springboot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white">
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=Node.js&logoColor=white">
-<img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white">
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=HTML5&logoColor=white">
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=CSS3&logoColor=white">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=JavaScript&logoColor=white">
+<br />
 
-</div>
-<br> -->
-
-## **⚽️ INFO**
-
-<!-- ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=zito-git&hide=contribs,prs&show_icons=true&theme=테마&count_private=true) -->
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=zito-git&theme=dark)](https://git.io/streak-stats)
-
-<!-- ## **💬 LANGUAGES**
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=zito-git)](https://github.com/anuraghazra/github-readme-stats) -->
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&pause=1000&color=000&random=false&width=435&lines=zito-git)](https://git.io/typing-svg)
+<p align="center">
+  <a href="https://github.com/zito-git">
+    <img src="https://streak-stats.demolab.com/?user=zito-git&background=0A0A0A&border=1F1F1F&stroke=1F1F1F&ring=FF5A1F&fire=FF5A1F&currStreakNum=F2EFE9&sideNums=F2EFE9&currStreakLabel=FF5A1F&sideLabels=6B6B6B&dates=6B6B6B&hide_border=false&border_radius=22" width="100%" alt="깃허브 연속 기여 기록" />
+  </a>
+</p>
